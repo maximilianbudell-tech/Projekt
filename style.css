@@ -1,0 +1,94 @@
+body{
+    display: grid;
+    grid-template-columns: repeat(15, 1fr);
+    grid-template-rows: repeat(20,20px);
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 15px;
+    
+
+    background-image: url(./img/02b5d690-7c37-45fb-8ccd-70ebbe33d590.png);
+    background-size: auto;
+    background-repeat:repeat
+
+}
+
+header{
+    grid-column:  1 / span 15;
+    grid-row: 1 / span 4;
+    background-color: #E9EEDF;
+
+
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+padding-right: 100px;
+}
+
+#vilkenmat{
+    background-image: url(./img/863057a3-637d-4c77-ab2e-510bb1ba9660.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+
+
+
+    grid-column: 1 / span 15;
+    grid-row: 6 / span 15;
+
+    display: flex;
+    flex-direction: column;
+}
+
+#BCW{
+    color: #FF7D00;
+    font-family: "Kaushan Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    
+}
+#tid{
+    color: white;
+    align-self: flex-start;
+    
+}
+#port{
+    color: white;
+}
+#Wraps{
+    color: #FF7D00;
+    font-family: "Permanent Marker", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info h4{
+    margin: 0;
+    color: white;
+}
+
+.info p{
+    margin: 0;
+    color: white;
+}
+#matinfo{
+    display: flex;
+    gap: 40px;
+    margin-top: auto;
+    margin-bottom: 10px;
+    background-color: black;
+
+
+    padding: 15px;
+    border-radius: 10px;
+    width: fit-content;
+}
