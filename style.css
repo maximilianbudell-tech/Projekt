@@ -141,3 +141,47 @@ margin-top: 20px;
     font-style:normal;
 }
 
+#Tips{
+    grid-column: 1 / span 4;
+    grid-row: 44 / span 5;
+
+    display: flex;
+    align-items: center;
+}
+#Tips h1 {
+    color: #FF7D00;
+    font-family: "Caveat Brush", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#Ranch{
+    grid-column: 5 / span 5;
+    grid-row: 44 / span 5;
+
+    background-color: #FF7D00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#Ranch a{
+        font-family: "Paytone One";
+    font-weight: bolder;
+    font-size: 20px;
+    font-style:normal;
+}
+
+#Buffalo{
+    grid-column: 11 / span 5;
+    grid-row: 44 /span 5;
+    background-color: #FF7D00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#Buffalo a{
+        font-family: "Paytone One";
+    font-weight: bolder;
+    font-size: 20px;
+    font-style:normal;
+}
