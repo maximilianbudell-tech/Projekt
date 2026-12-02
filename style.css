@@ -254,7 +254,8 @@ nav a:hover {
 }
 
 .ranchsida #vilkenmat{
-    background-image: url(./img/RanchSåsBanner.png);
+    background-image: linear-gradient(to right, rgba(0,0,0,0.65), rgba(0,0,0,0)), url(./img/RanchSåsBanner.png);
+    border: solid 2px #99C68B;
 }
 #Amerikanskt{
     color: #f6f1de;
@@ -266,6 +267,7 @@ nav a:hover {
     color: #99C68B;
     font-family: "Permanent Marker", cursive;
     font-size: 65px;
+    font-weight: 400;
     
     
 }
@@ -273,9 +275,6 @@ nav a:hover {
     border: 4px solid #99C68B;
     background-color: white;
     
-}
-.ranchsida .info h4 {
-    color: black;
 }
 .ranchsida .info p {
     color: black;
@@ -321,12 +320,12 @@ nav a:hover {
     border-radius: 15px;
 }
 
-.ranchsida #Tillbaka {
+.ranchsida #Tillbaka a {
     color:white;
     text-decoration: none;
     font-family: "Paytone One";
     font-size: 20px;
-    display: 20px;
+    display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
@@ -335,4 +334,10 @@ nav a:hover {
 }
 .ranchsida #Tips h1 {
     color: #99C68B;
+}
+
+
+.ranchsida #tid,
+.ranchsida #port {
+    color: black;
 }
