@@ -247,3 +247,92 @@ nav a:hover {
 .Inga:hover{
     color: #b85400;
 }
+
+
+.ranchsida{
+    background-image: url(./img/VitWoodBackground.png);
+}
+
+.ranchsida #vilkenmat{
+    background-image: url(./img/RanchSåsBanner.png);
+}
+#Amerikanskt{
+    color: #f6f1de;
+    font-family: "Kaushan Script", cursive;
+    font-size: 45px;
+    margin-top: 20px;
+}
+#RS{
+    color: #99C68B;
+    font-family: "Permanent Marker", cursive;
+    font-size: 65px;
+    
+    
+}
+.ranchsida #matinfo {
+    border: 4px solid #99C68B;
+    background-color: white;
+    
+}
+.ranchsida .info h4 {
+    color: black;
+}
+.ranchsida .info p {
+    color: black;
+}
+
+.ranchsida #Ingredienser {
+    border: 2px solid #99C68B;
+    border-radius: 10px;
+}
+.ranchsida #Lagar{
+    border:2px solid #99C68B;
+    border-radius: 10px;
+}
+.ranchsida .Inga{
+    color:#49734c
+}
+.ranchsida .Inga:hover {
+    color: #274c2b;
+}
+.ranchsida #Buffalo {
+    grid-column: 11/ span 5;
+    grid-row: 7;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(./img/Buffalo.png);
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #99C68B;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ranchsida #Tillbaka {
+    grid-column: 5 / span 5;
+    grid-row: 7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(./img/ChickenWrap.png);
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #99C68B;
+    border-radius: 15px;
+}
+
+.ranchsida #Tillbaka {
+    color:white;
+    text-decoration: none;
+    font-family: "Paytone One";
+    font-size: 20px;
+    display: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+.ranchsida #Tips h1 {
+    color: #99C68B;
+}
