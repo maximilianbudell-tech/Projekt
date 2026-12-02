@@ -97,8 +97,6 @@ padding-right: 100px;
 background-color: #E9EEDF;
 grid-column: 1 / span 6;
 padding: 15px;
-margin-top: 20px;
-height: fit-content;
 }
 #Ingredienser h3 {
     margin-top: 0;
@@ -111,7 +109,6 @@ height: fit-content;
 background-color: #E9EEDF;
 grid-column: 8 / span 8;
 padding: 15px;
-margin-top: 20px;
 }
 
 #Lagar h3{
